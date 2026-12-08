@@ -401,6 +401,40 @@ body {
 .js .pg{display:none}.js .pg.on{display:block}
 html:not(.js) .pg + .pg{border-top:1px solid #555;margin-top:60px;padding-top:40px}
 html{scroll-behavior:smooth}
+
+/* photo viewer lives outside the page wrappers */
+:root{--bg:#ece9e2;--ink:#1a1a1a;--mute:#6b6b6b}[data-theme="dark"]{--bg:#1a1a1a;--ink:#ece9e2;--mute:#9a9a96}
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: var(--bg);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    cursor: zoom-out;
+    padding: 40px;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+.lightbox-close {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    background: transparent;
+    border: none;
+    color: var(--mute);
+    font-family: monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    padding: 6px 8px;
+}
+.lightbox-close:hover { color: var(--ink); }
 </style>
 </head>
 <body>
