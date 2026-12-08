@@ -120,6 +120,14 @@ a { color: var(--ink); }
     cursor: zoom-in;
     transition: opacity 0.2s ease;
 }
+/* Tall lamps (06, 07): their cut-outs read small, so draw them larger */
+[data-model="06"] .product-images img.cutout,
+[data-model="07"] .product-images img.cutout {
+    transform: scale(1.2) scaleX(1.05);
+    transform-origin: 50% 90%;   /* grow upwards from the floor line */
+    margin-top: 8%;              /* room for the taller lamp above */
+}
+[data-model="06"] .product-images img.cutout { transform: scale(1.2) scaleX(1.12); }   /* 06 a bit wider */
 .product-images img:hover { opacity: 0.85; }
 
 .lightbox {

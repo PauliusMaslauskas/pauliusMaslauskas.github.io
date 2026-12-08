@@ -83,6 +83,11 @@ hr {
     gap: 60px 40px;
     margin: 30px 0;
 }
+/* 7 pieces: rows of 3 / 2 / 2, aligned left (06 sits with 07) */
+@media (min-width: 769px) {
+    .gallery .lamp-item:nth-of-type(4),
+    .gallery .lamp-item:nth-of-type(6) { grid-column: 1; }
+}
 
 .lamp-item {
     display: block;
@@ -107,6 +112,22 @@ hr {
     width: 100%;
     height: 100%;
     object-fit: contain;
+}
+/* Modelis 02 (brick) is wide, so it is drawn 5% narrower and a touch darker to sit better next to the others */
+.lamp-item[href="products/02/"] .lamp-img img {
+    transform: scaleX(0.95);
+    filter: brightness(0.92);
+}
+
+/* The two tall floor lamps (06, 07) drawn 35% larger (and 5% wider) so they read as the big pieces */
+.lamp-item[href="products/06/"] .lamp-img,
+.lamp-item[href="products/07/"] .lamp-img { overflow: visible; }
+.lamp-item[href="products/06/"],
+.lamp-item[href="products/07/"] { margin-top: 90px; }   /* room for the taller lamps */
+.lamp-item[href="products/06/"] .lamp-img img,
+.lamp-item[href="products/07/"] .lamp-img img {
+    transform: scale(1.35) scaleX(1.05);
+    transform-origin: 50% 90%;   /* grow upwards from the floor line */
 }
 
 .lamp-info h3 {
