@@ -41,4 +41,4 @@ Pieces are numbered Modelis 01, 02, 03 … with no separate names.
        </div>
    </a>
    ```
-4. Add `https://glostoakis.lt/products/NN/` to `sitemap/sitemap.xml`.
+4. Add `https://glostoakis.lt/products/NN/` to `sitemap.xml`.
