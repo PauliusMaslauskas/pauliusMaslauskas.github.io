@@ -1,10 +1,8 @@
 <!DOCTYPE html>
-<html lang="lt" data-theme="dark">
-<head>
+<html lang="lt" data-theme="dark"><head>
 <script>document.documentElement.classList.add("js")</script>
 <meta charset="UTF-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GLOSTO AKIS — peržiūra</title>
-<style>:root {
+<title>GLOSTO AKIS — peržiūra</title><style>:root {
     --bg: #ece9e2;
     --ink: #1a1a1a;
     --mute: #6b6b6b;
@@ -402,8 +400,7 @@ body {
 html:not(.js) .pg + .pg{border-top:1px solid #555;margin-top:60px;padding-top:40px}
 html{scroll-behavior:smooth}
 
-/* photo viewer lives outside the page wrappers */
-:root{--bg:#ece9e2;--ink:#1a1a1a;--mute:#6b6b6b}[data-theme="dark"]{--bg:#1a1a1a;--ink:#ece9e2;--mute:#9a9a96}
+:root{--bg:#ece9e2;--ink:#1a1a1a;--mute:#6b6b6b;--spec:#4a4a4a}[data-theme="dark"]{--bg:#1a1a1a;--ink:#ece9e2;--mute:#9a9a96;--spec:#cfcdc6}
 .lightbox {
     position: fixed;
     inset: 0;
@@ -434,10 +431,7 @@ html{scroll-behavior:smooth}
     cursor: pointer;
     padding: 6px 8px;
 }
-.lightbox-close:hover { color: var(--ink); }
-</style>
-</head>
-<body>
+.lightbox-close:hover { color: var(--ink); }</style></head><body>
 <div class="pg pg-home" id="home">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
         <span data-light>TAMSA</span>
@@ -470,7 +464,7 @@ html{scroll-behavior:smooth}
                 </div>
                 <div class="lamp-info">
                     <h3>Modelis 01 —</h3>
-                    <p>~32 cm · ~3,5 kg · 240 €</p>
+                    <p>— cm · — kg</p>
                 </div>
             </a>
 
@@ -480,7 +474,7 @@ html{scroll-behavior:smooth}
                 </div>
                 <div class="lamp-info">
                     <h3>Modelis 02 —</h3>
-                    <p>~25 cm · ~2,5 kg · 190 €</p>
+                    <p>— cm · — kg</p>
                 </div>
             </a>
 
@@ -490,7 +484,7 @@ html{scroll-behavior:smooth}
                 </div>
                 <div class="lamp-info">
                     <h3>Modelis 03 —</h3>
-                    <p>~34 cm · ~9 kg · 280 €</p>
+                    <p>— cm · — kg</p>
                 </div>
             </a>
 
@@ -500,7 +494,7 @@ html{scroll-behavior:smooth}
                 </div>
                 <div class="lamp-info">
                     <h3>Modelis 04 —</h3>
-                    <p>~65 cm · ~20 kg · 550 €</p>
+                    <p>— cm · — kg</p>
                 </div>
             </a>
 
@@ -510,7 +504,7 @@ html{scroll-behavior:smooth}
                 </div>
                 <div class="lamp-info">
                     <h3>Modelis 05 —</h3>
-                    <p>~100 cm · ~25 kg · 750 €</p>
+                    <p>— cm · — kg</p>
                 </div>
             </a>
 
@@ -520,7 +514,7 @@ html{scroll-behavior:smooth}
                 </div>
                 <div class="lamp-info">
                     <h3>Modelis 06 —</h3>
-                    <p>~125 cm · ~25 kg · 850 €</p>
+                    <p>— cm · — kg</p>
                 </div>
             </a>
 
@@ -530,7 +524,7 @@ html{scroll-behavior:smooth}
                 </div>
                 <div class="lamp-info">
                     <h3>Modelis 07 —</h3>
-                    <p>~150 cm · ~30 kg · 950 €</p>
+                    <p>— cm · — kg</p>
                 </div>
             </a>
         </div>
@@ -545,7 +539,7 @@ html{scroll-behavior:smooth}
     </section>
 
     <footer>
-        <p>© 2025 Glosto Akis.</p>
+        <p>© 2026 Glosto Akis.</p>
     </footer>
 
     
@@ -580,12 +574,12 @@ html{scroll-behavior:smooth}
 
             <h3>Specifikacijos</h3>
             <div class="specs">
-                <p>Aukštis: ~32 cm</p>
-                <p>Svoris: ~3,5 kg</p>
-                <p>Maitinimas: —</p>
+                <p>Aukštis: — cm</p>
+                <p>Svoris: — kg</p>
+                <p>Maitinimas: 12 V DC · 1,0 A, adapteris pridedamas</p>
             </div>
 
-            <h3>Kaina: 240 €</h3>
+            <h3 class="strike">Kaina</h3>
 
             <hr>
 
@@ -594,10 +588,10 @@ html{scroll-behavior:smooth}
     </div>
 
     <!-- "12v" or "220v": shows the matching care & safety text from js/care.js -->
-    <section class="care" data-power=""></section>
+    <section class="care" data-power="12v"></section>
 
     <footer>
-        <p>© 2025 Glosto Akis.</p>
+        <p>© 2026 Glosto Akis.</p>
     </footer>
 
     
@@ -634,12 +628,12 @@ html{scroll-behavior:smooth}
 
             <h3>Specifikacijos</h3>
             <div class="specs">
-                <p>Aukštis: ~25 cm</p>
-                <p>Svoris: ~2,5 kg</p>
-                <p>Maitinimas: —</p>
+                <p>Aukštis: — cm</p>
+                <p>Svoris: — kg</p>
+                <p>Maitinimas: 12 V DC · 1,0 A, adapteris pridedamas</p>
             </div>
 
-            <h3>Kaina: 190 €</h3>
+            <h3 class="strike">Kaina</h3>
 
             <hr>
 
@@ -648,10 +642,10 @@ html{scroll-behavior:smooth}
     </div>
 
     <!-- "12v" or "220v": shows the matching care & safety text from js/care.js -->
-    <section class="care" data-power=""></section>
+    <section class="care" data-power="12v"></section>
 
     <footer>
-        <p>© 2025 Glosto Akis.</p>
+        <p>© 2026 Glosto Akis.</p>
     </footer>
 
     
@@ -688,12 +682,12 @@ html{scroll-behavior:smooth}
 
             <h3>Specifikacijos</h3>
             <div class="specs">
-                <p>Aukštis: ~34 cm</p>
-                <p>Svoris: ~9 kg</p>
-                <p>Maitinimas: —</p>
+                <p>Aukštis: — cm</p>
+                <p>Svoris: — kg</p>
+                <p>Maitinimas: 220–240 V ~ 50 Hz, tiesiai į lizdą</p>
             </div>
 
-            <h3>Kaina: 280 €</h3>
+            <h3 class="strike">Kaina</h3>
 
             <hr>
 
@@ -702,10 +696,10 @@ html{scroll-behavior:smooth}
     </div>
 
     <!-- "12v" or "220v": shows the matching care & safety text from js/care.js -->
-    <section class="care" data-power=""></section>
+    <section class="care" data-power="220v"></section>
 
     <footer>
-        <p>© 2025 Glosto Akis.</p>
+        <p>© 2026 Glosto Akis.</p>
     </footer>
 
     
@@ -742,12 +736,12 @@ html{scroll-behavior:smooth}
 
             <h3>Specifikacijos</h3>
             <div class="specs">
-                <p>Aukštis: ~65 cm</p>
-                <p>Svoris: ~20 kg</p>
-                <p>Maitinimas: —</p>
+                <p>Aukštis: — cm</p>
+                <p>Svoris: — kg</p>
+                <p>Maitinimas: 12 V DC · 1,0 A, adapteris pridedamas</p>
             </div>
 
-            <h3>Kaina: 550 €</h3>
+            <h3 class="strike">Kaina</h3>
 
             <hr>
 
@@ -756,10 +750,10 @@ html{scroll-behavior:smooth}
     </div>
 
     <!-- "12v" or "220v": shows the matching care & safety text from js/care.js -->
-    <section class="care" data-power=""></section>
+    <section class="care" data-power="12v"></section>
 
     <footer>
-        <p>© 2025 Glosto Akis.</p>
+        <p>© 2026 Glosto Akis.</p>
     </footer>
 
     
@@ -797,12 +791,12 @@ html{scroll-behavior:smooth}
 
             <h3>Specifikacijos</h3>
             <div class="specs">
-                <p>Aukštis: ~100 cm</p>
-                <p>Svoris: ~25 kg</p>
-                <p>Maitinimas: —</p>
+                <p>Aukštis: — cm</p>
+                <p>Svoris: — kg</p>
+                <p>Maitinimas: 12 V DC · 1,0 A, adapteris pridedamas</p>
             </div>
 
-            <h3>Kaina: 750 €</h3>
+            <h3 class="strike">Kaina</h3>
 
             <hr>
 
@@ -811,10 +805,10 @@ html{scroll-behavior:smooth}
     </div>
 
     <!-- "12v" or "220v": shows the matching care & safety text from js/care.js -->
-    <section class="care" data-power=""></section>
+    <section class="care" data-power="12v"></section>
 
     <footer>
-        <p>© 2025 Glosto Akis.</p>
+        <p>© 2026 Glosto Akis.</p>
     </footer>
 
     
@@ -851,12 +845,12 @@ html{scroll-behavior:smooth}
 
             <h3>Specifikacijos</h3>
             <div class="specs">
-                <p>Aukštis: ~125 cm</p>
-                <p>Svoris: ~25 kg</p>
-                <p>Maitinimas: —</p>
+                <p>Aukštis: — cm</p>
+                <p>Svoris: — kg</p>
+                <p>Maitinimas: 220–240 V ~ 50 Hz, tiesiai į lizdą</p>
             </div>
 
-            <h3>Kaina: 850 €</h3>
+            <h3 class="strike">Kaina</h3>
 
             <hr>
 
@@ -865,10 +859,10 @@ html{scroll-behavior:smooth}
     </div>
 
     <!-- "12v" or "220v": shows the matching care & safety text from js/care.js -->
-    <section class="care" data-power=""></section>
+    <section class="care" data-power="220v"></section>
 
     <footer>
-        <p>© 2025 Glosto Akis.</p>
+        <p>© 2026 Glosto Akis.</p>
     </footer>
 
     
@@ -905,12 +899,12 @@ html{scroll-behavior:smooth}
 
             <h3>Specifikacijos</h3>
             <div class="specs">
-                <p>Aukštis: ~150 cm</p>
-                <p>Svoris: ~30 kg</p>
-                <p>Maitinimas: —</p>
+                <p>Aukštis: — cm</p>
+                <p>Svoris: — kg</p>
+                <p>Maitinimas: 220–240 V ~ 50 Hz, tiesiai į lizdą</p>
             </div>
 
-            <h3>Kaina: 950 €</h3>
+            <h3 class="strike">Kaina</h3>
 
             <hr>
 
@@ -919,10 +913,10 @@ html{scroll-behavior:smooth}
     </div>
 
     <!-- "12v" or "220v": shows the matching care & safety text from js/care.js -->
-    <section class="care" data-power=""></section>
+    <section class="care" data-power="220v"></section>
 
     <footer>
-        <p>© 2025 Glosto Akis.</p>
+        <p>© 2026 Glosto Akis.</p>
     </footer>
 
     
@@ -936,8 +930,59 @@ html{scroll-behavior:smooth}
     else html.removeAttribute('data-theme');
     try { localStorage.setItem('theme', next); } catch (e) {}
 }
-</script>
-<script>(function () {
+
+// Care & safety text from the printed care cards, shared by every product page.
+// A page opts in with  <section class="care" data-power="12v"></section>  (or "220v").
+// Edit the wording here once and every product page follows.
+(function () {
+    var EMAIL = '<a href="mailto:labas@glostoakis.lt">labas@glostoakis.lt</a>';
+
+    var CARE = [
+        'Dulkes valykite sausa arba vos drėgna šluoste. Valiklių nenaudokite.',
+        'Betonas yra porėtas, todėl nemėgsta vandens, riebalų ir dažančių skysčių.',
+        'Šviestuvas sunkus, todėl pernešdami laikykite už pagrindo, ne už laido.',
+        'Statykite ant lygaus, tvirto paviršiaus.',
+        'Skirtas naudoti tik sausose vidaus patalpose.',
+        'Smulkios poros ir atspalvių skirtumai yra natūrali betono dalis.',
+        'Kiekvienas gaminys turi savo tekstūrą – tai ne defektas.'
+    ];
+
+    var SAFETY = {
+        '12v': [
+            '<b>Maitinimas:</b> 12 V DC per pridedamą adapterį (jungiamas į 220–240 V ~ 50 Hz lizdą).',
+            'Naudokite tik pridedamą adapterį. Keisdami rinkitės tokį patį: 12 V DC, ne mažiau kaip 1,0 A.',
+            // "iki 12 W" = adapter maximum (12 V × 1,0 A); replace with the exact LED wattage if known.
+            '<b>Šviesos šaltinis:</b> 12 V LED, iki 12 W. Nejunkite šviestuvo tiesiai į elektros tinklą.',
+            'Ilgai nenaudodami ištraukite adapterį iš lizdo.',
+            '<b>Kilus klausimams rašykite:</b> ' + EMAIL
+        ],
+        '220v': [
+            '<b>Maitinimas:</b> 220–240 V ~ 50 Hz. Nenaudokite šviestuvo, jei pažeistas laidas ar kištukas.',
+            'Prieš keisdami lemputę ištraukite kištuką iš lizdo ir palaukite, kol lemputė atvės.',
+            '<b>Kilus klausimams rašykite:</b> ' + EMAIL
+        ]
+    };
+
+    function paragraphs(lines) {
+        return lines.map(function (l) { return '<p>' + l + '</p>'; }).join('');
+    }
+
+    document.querySelectorAll('.care[data-power]').forEach(function (el) {
+        var safety = SAFETY[el.dataset.power];
+        if (!safety) {
+            console.warn('care.js: unknown data-power "' + el.dataset.power + '", use "12v" or "220v"');
+            return;
+        }
+        el.innerHTML =
+            '<h2>Priežiūra ir sauga</h2>' +
+            '<div class="care-cols">' +
+                '<div><h4>Kad šviestuvas gyvuotų ilgai:</h4>' + paragraphs(CARE) + '</div>' +
+                '<div><h4>Kad šviestų saugiai:</h4>' + paragraphs(safety) + '</div>' +
+            '</div>';
+    });
+})();
+
+(function () {
     var lightbox = document.createElement('div');
     lightbox.className = 'lightbox';
     lightbox.setAttribute('role', 'dialog');
@@ -974,9 +1019,4 @@ html{scroll-behavior:smooth}
         if (e.key === 'Escape' && lightbox.classList.contains('open')) close();
     });
 })();
-</script>
-<script>
-function show(){var id=(location.hash||'#home').slice(1);var el=document.getElementById(id)||document.getElementById('home');
-document.querySelectorAll('.pg').forEach(function(p){p.classList.toggle('on',p===el)});window.scrollTo(0,0);}
-window.addEventListener('hashchange',show);show();</script>
-</body></html>
+</script><script>function show(){var id=(location.hash||'#home').slice(1);var el=document.getElementById(id)||document.getElementById('home');document.querySelectorAll('.pg').forEach(function(p){p.classList.toggle('on',p===el)});window.scrollTo(0,0);}window.addEventListener('hashchange',show);show();</script></body></html>
