@@ -120,21 +120,21 @@ body {
     object-fit: contain;
 }
 /* Modelis 02 (brick) is wide, so it is drawn 5% narrower and a touch darker to sit better next to the others */
-.pg-home .lamp-item[href="products/02/"] .lamp-img img {
+.pg-home .lamp-item[href="#p02"] .lamp-img img {
     transform: scaleX(0.95);
     filter: brightness(0.92);
 }
 
 /* The two tall floor lamps (06, 07) drawn 35% larger (and 5% wider) so they read as the big pieces */
-.pg-home .lamp-item[href="products/06/"] .lamp-img, .pg-home .lamp-item[href="products/07/"] .lamp-img { overflow: visible; }
-.pg-home .lamp-item[href="products/06/"], .pg-home .lamp-item[href="products/07/"] { margin-top: 90px; }   /* room for the taller lamps */
-.pg-home .lamp-item[href="products/06/"] .lamp-img img, .pg-home .lamp-item[href="products/07/"] .lamp-img img {
+.pg-home .lamp-item[href="#p06"] .lamp-img, .pg-home .lamp-item[href="#p07"] .lamp-img { overflow: visible; }
+.pg-home .lamp-item[href="#p06"], .pg-home .lamp-item[href="#p07"] { margin-top: 90px; }   /* room for the taller lamps */
+.pg-home .lamp-item[href="#p06"] .lamp-img img, .pg-home .lamp-item[href="#p07"] .lamp-img img {
     transform: scale(1.35) scaleX(1.05);
     transform-origin: 50% 90%;   /* grow upwards from the floor line */
 }
 
 /* Modelis 05 drawn 15% wider */
-.pg-home .lamp-item[href="products/05/"] .lamp-img img { transform: scaleX(1.15); }
+.pg-home .lamp-item[href="#p05"] .lamp-img img { transform: scaleX(1.15); }
 
 .pg-home .lamp-info h3 {
     font-weight: normal;
