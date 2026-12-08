@@ -42,6 +42,15 @@
         .soon p { max-width: 520px; }
         .soon .contact { margin-top: 20px; font-size: 0.9em; }
         .soon .contact p + p { margin-top: 8px; }
+        .countdown {
+            display: flex;
+            gap: 28px;
+            font-variant-numeric: tabular-nums;
+        }
+        .countdown div { display: flex; flex-direction: column; align-items: center; }
+        .countdown b { font-weight: normal; font-size: 2.2em; letter-spacing: 2px; }
+        .countdown span { color: var(--mute); font-size: 0.7em; letter-spacing: 3px; text-transform: uppercase; }
+        .countdown[hidden] { display: none; }
     </style>
 </head>
 <body>
@@ -54,6 +63,11 @@
         <img src="img/logo-header-black.svg" alt="Glosto Akis" class="logo-group">
         <h1>GLOSTO AKIS</h1>
         <div class="tag">Netrukus · Coming soon</div>
+        <div class="countdown" id="countdown" data-until="2026-12-09T11:00:00+02:00" hidden>
+            <div><b data-h>00</b><span>val</span></div>
+            <div><b data-m>00</b><span>min</span></div>
+            <div><b data-s>00</b><span>sek</span></div>
+        </div>
         <div class="contact">
             <p><a href="mailto:labas@glostoakis.lt">labas@glostoakis.lt</a></p>
             <p><a href="https://www.instagram.com/glostoakis/" target="_blank" rel="noopener">@glostoakis</a></p>
@@ -61,5 +75,24 @@
     </section>
 
     <script src="js/theme.js"></script>
+    <script>
+    // Countdown to the drop: 9 Dec 2026, 11:00 Vilnius time. Hides itself once the time has passed.
+    (function () {
+        var el = document.getElementById('countdown');
+        var until = new Date(el.dataset.until).getTime();
+        var h = el.querySelector('[data-h]'), m = el.querySelector('[data-m]'), s = el.querySelector('[data-s]');
+        function pad(n) { return (n < 10 ? '0' : '') + n; }
+        function tick() {
+            var left = Math.floor((until - Date.now()) / 1000);
+            if (left <= 0) { el.hidden = true; return; }
+            h.textContent = pad(Math.floor(left / 3600));
+            m.textContent = pad(Math.floor(left % 3600 / 60));
+            s.textContent = pad(left % 60);
+            el.hidden = false;
+            setTimeout(tick, 1000 - Date.now() % 1000);
+        }
+        tick();
+    })();
+    </script>
 </body>
 </html>
