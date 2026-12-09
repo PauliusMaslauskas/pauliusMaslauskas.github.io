@@ -9,4 +9,32 @@
   <loc>https://glostoakis.lt/</loc>
   <priority>1.00</priority>
 </url>
+<url>
+  <loc>https://glostoakis.lt/products/01/</loc>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://glostoakis.lt/products/02/</loc>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://glostoakis.lt/products/03/</loc>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://glostoakis.lt/products/04/</loc>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://glostoakis.lt/products/05/</loc>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://glostoakis.lt/products/06/</loc>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://glostoakis.lt/products/07/</loc>
+  <priority>0.80</priority>
+</url>
 </urlset>
