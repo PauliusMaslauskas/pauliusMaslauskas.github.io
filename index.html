@@ -10,7 +10,7 @@
         "alternateName": "Glosto Akis",
         "url": "https://glostoakis.lt/",
         "logo": "https://glostoakis.lt/img/icon-512.png",
-        "description": "GLOSTO AKIS — Vilniaus studija, kurianti vienetinius rankų darbo šviestuvus iš antrinio gyvenimo medžiagų: betono, plytų, stiklo ir metalo. Pirmoji kolekcija — netrukus.",
+        "description": "GLOSTO AKIS — Vilniaus studija, kurianti vienetinius rankų darbo šviestuvus iš antrinio gyvenimo medžiagų: betono, plytų, stiklo ir metalo. Pirmoji kolekcija — 7 vienetiniai šviestuvai.",
         "email": "labas@glostoakis.lt",
         "telephone": "+37064736093",
         "address": {"@type": "PostalAddress", "addressLocality": "Vilnius", "addressCountry": "LT"},
@@ -35,46 +35,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GLOSTO AKIS — rankų darbo šviestuvai iš betono, plytų ir stiklo | Vilnius</title>
-    <meta name="description" content="GLOSTO AKIS — Vilniaus studija, kurianti vienetinius rankų darbo šviestuvus iš antrinio gyvenimo medžiagų: betono, plytų, stiklo ir metalo. Pirmoji kolekcija — netrukus.">
+    <meta name="description" content="GLOSTO AKIS — Vilniaus studija, kurianti vienetinius rankų darbo šviestuvus iš antrinio gyvenimo medžiagų: betono, plytų, stiklo ir metalo. Pirmoji kolekcija — 7 vienetiniai šviestuvai.">
     <link rel="canonical" href="https://glostoakis.lt/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="GLOSTO AKIS">
     <meta property="og:locale" content="lt_LT">
     <meta property="og:title" content="GLOSTO AKIS — rankų darbo šviestuvai iš betono, plytų ir stiklo">
-    <meta property="og:description" content="GLOSTO AKIS — Vilniaus studija, kurianti vienetinius rankų darbo šviestuvus iš antrinio gyvenimo medžiagų: betono, plytų, stiklo ir metalo. Pirmoji kolekcija — netrukus.">
+    <meta property="og:description" content="GLOSTO AKIS — Vilniaus studija, kurianti vienetinius rankų darbo šviestuvus iš antrinio gyvenimo medžiagų: betono, plytų, stiklo ir metalo. Pirmoji kolekcija — 7 vienetiniai šviestuvai.">
     <meta property="og:url" content="https://glostoakis.lt/">
-    <style>
-        .soon {
-            min-height: 80vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            gap: 24px;
-        }
-        .soon img { height: 96px; }
-        [data-theme="dark"] .soon img { filter: invert(1); }
-        .soon h1 { letter-spacing: 4px; }
-        .soon .tag {
-            color: var(--mute);
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            font-size: 0.85em;
-        }
-        .soon p { max-width: 520px; }
-        .soon .contact { margin-top: 20px; font-size: 0.9em; }
-        .soon .contact p + p { margin-top: 8px; }
-        .countdown {
-            display: flex;
-            gap: 28px;
-            font-variant-numeric: tabular-nums;
-        }
-        .countdown div { display: flex; flex-direction: column; align-items: center; }
-        .countdown b { font-weight: normal; font-size: 2.2em; letter-spacing: 2px; }
-        .countdown span { color: var(--mute); font-size: 0.7em; letter-spacing: 3px; text-transform: uppercase; }
-        .countdown[hidden] { display: none; }
-    </style>
 </head>
 <body>
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
@@ -82,40 +50,110 @@
         <span data-dark>ŠVIESA</span>
     </button>
 
-    <section class="soon">
-        <img src="img/logo-header-black.svg" alt="Glosto Akis" class="logo-group">
-        <h1>GLOSTO AKIS</h1>
-        <div class="tag">Netrukus · Coming soon</div>
-        <div class="countdown" id="countdown" data-until="2026-12-09T11:00:00+02:00" hidden>
-            <div><b data-h>00</b><span>val</span></div>
-            <div><b data-m>00</b><span>min</span></div>
-            <div><b data-s>00</b><span>sek</span></div>
+    <header>
+        <div class="logo-group">
+            <img src="img/logo-header-black.svg" alt="Logo">
+            <h1>GLOSTO AKIS</h1>
         </div>
-        <div class="contact">
-            <p><a href="mailto:labas@glostoakis.lt">labas@glostoakis.lt</a></p>
-            <p><a href="https://www.instagram.com/glostoakis/" target="_blank" rel="noopener">@glostoakis</a></p>
+    </header>
+
+    <hr>
+
+    <section>
+        <p> Kiekvienas kūrinys gimsta iš antrinio gyvenimo – iš medžiagų, kurios jau buvo, tarnavo, dėvėjosi. Metalas, betonas, stiklas – šaltos, tvirtos, brutalios substancijos, perdirbtos ir prikeltos naujam etapui.</p>
+        <p>Šviesa čia tampa jungtimi tarp priešybių. Ji įsiskverbia į kietą paviršių, pramuša grubumą ir sukuria šilumos pojūtį.</p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Kolekcija</h2>
+        <div class="gallery">
+            <!-- Pieces go here, one .lamp-item each. See README "Adding a piece". -->
+            <a href="products/01/" class="lamp-item">
+                <div class="lamp-img">
+                    <img src="img/product/lamp_01_1.png?v=ef06d4ec" alt="Modelis 01">
+                </div>
+                <div class="lamp-info">
+                    <h3>Modelis 01 —</h3>
+                    <p>~32 cm · ~3,5 kg · 390 €</p>
+                </div>
+            </a>
+
+            <a href="products/02/" class="lamp-item">
+                <div class="lamp-img">
+                    <img src="img/product/lamp_02_1.png?v=6328eb60" alt="Modelis 02">
+                </div>
+                <div class="lamp-info">
+                    <h3>Modelis 02 —</h3>
+                    <p>~25 cm · ~2,5 kg · 200 €</p>
+                </div>
+            </a>
+
+            <a href="products/03/" class="lamp-item">
+                <div class="lamp-img">
+                    <img src="img/product/lamp_03_1.png?v=1c107b74" alt="Modelis 03">
+                </div>
+                <div class="lamp-info">
+                    <h3>Modelis 03 —</h3>
+                    <p>~34 cm · ~9 kg · 350 €</p>
+                </div>
+            </a>
+
+            <a href="products/04/" class="lamp-item">
+                <div class="lamp-img">
+                    <img src="img/product/lamp_04_1.png?v=97ce84b3" alt="Modelis 04">
+                </div>
+                <div class="lamp-info">
+                    <h3>Modelis 04 —</h3>
+                    <p>~65 cm · ~20 kg · 550 €</p>
+                </div>
+            </a>
+
+            <a href="products/05/" class="lamp-item">
+                <div class="lamp-img">
+                    <img src="img/product/lamp_05_1.png?v=578e502b" alt="Modelis 05">
+                </div>
+                <div class="lamp-info">
+                    <h3>Modelis 05 —</h3>
+                    <p>~100 cm · ~25 kg · 750 €</p>
+                </div>
+            </a>
+
+            <a href="products/06/" class="lamp-item">
+                <div class="lamp-img">
+                    <img src="img/product/lamp_06_1.png?v=a03f7e7a" alt="Modelis 06">
+                </div>
+                <div class="lamp-info">
+                    <h3>Modelis 06 —</h3>
+                    <p>~155–160 cm · ~55 kg · 1 200 €</p>
+                </div>
+            </a>
+
+            <a href="products/07/" class="lamp-item">
+                <div class="lamp-img">
+                    <img src="img/product/lamp_07_1.png?v=15546ae5" alt="Modelis 07">
+                </div>
+                <div class="lamp-info">
+                    <h3>Modelis 07 —</h3>
+                    <p>~150 cm · ~30 kg · 1 100 €</p>
+                </div>
+            </a>
         </div>
     </section>
 
+    <hr>
+
+    <section class="contact">
+        <h2>Kontaktai</h2>
+        <p><a href="mailto:labas@glostoakis.lt">labas@glostoakis.lt</a> || <a href="tel:+37064736093">+370 64 736 093</a></p>
+        <p>[Vilnius]</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Glosto Akis.</p>
+    </footer>
+
     <script src="js/theme.js"></script>
-    <script>
-    // Countdown to the drop: 9 Dec 2026, 11:00 Vilnius time. Hides itself once the time has passed.
-    (function () {
-        var el = document.getElementById('countdown');
-        var until = new Date(el.dataset.until).getTime();
-        var h = el.querySelector('[data-h]'), m = el.querySelector('[data-m]'), s = el.querySelector('[data-s]');
-        function pad(n) { return (n < 10 ? '0' : '') + n; }
-        function tick() {
-            var left = Math.floor((until - Date.now()) / 1000);
-            if (left <= 0) { el.hidden = true; return; }
-            h.textContent = pad(Math.floor(left / 3600));
-            m.textContent = pad(Math.floor(left % 3600 / 60));
-            s.textContent = pad(left % 60);
-            el.hidden = false;
-            setTimeout(tick, 1000 - Date.now() % 1000);
-        }
-        tick();
-    })();
-    </script>
 </body>
 </html>
