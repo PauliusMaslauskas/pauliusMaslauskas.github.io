@@ -38,27 +38,27 @@
         en: {
             title: 'Care and safety',
             careHead: 'To make your lamp last:',
-            safetyHead: 'To keep it safe:',
+            safetyHead: 'To keep it shining safely:',
             care: [
                 'Dust with a dry or barely damp cloth. Do not use cleaning products.',
                 'Concrete is porous, so keep it away from water, grease and staining liquids.',
-                'The lamp is heavy: carry it by the base, not by the cable.',
+                'The lamp is heavy, so carry it by the base, not by the cable.',
                 'Place it on a flat, sturdy surface.',
-                'For use in dry indoor spaces only.',
+                'For dry indoor use only.',
                 'Small pores and differences in shade are a natural part of concrete.',
-                'Every piece has its own texture – this is not a defect.'
+                'Each piece has its own texture – that is not a defect.'
             ],
             safety: {
                 '12v': [
                     '<b>Power:</b> 12 V DC through the included adapter (plugs into a 220–240 V ~ 50 Hz socket).',
                     'Use only the included adapter. If you replace it, choose the same type: 12 V DC, at least 1.0 A.',
                     '<b>Light source:</b> 12 V LED, up to 12 W. Do not connect the lamp directly to the mains.',
-                    'Unplug the adapter when the lamp is not used for a long time.',
+                    'Unplug the adapter if you won’t use the lamp for a long time.',
                     '<b>Questions? Write to:</b> ' + EMAIL
                 ],
                 '220v': [
                     '<b>Power:</b> 220–240 V ~ 50 Hz. Do not use the lamp if the cable or plug is damaged.',
-                    'Before changing the bulb, unplug the lamp and wait for the bulb to cool down.',
+                    'Before changing the bulb, unplug the lamp and let the bulb cool down.',
                     '<b>Questions? Write to:</b> ' + EMAIL
                 ]
             }
