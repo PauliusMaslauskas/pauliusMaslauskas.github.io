@@ -3,7 +3,7 @@
     lightbox.className = 'lightbox';
     lightbox.setAttribute('role', 'dialog');
     lightbox.setAttribute('aria-hidden', 'true');
-    lightbox.innerHTML = '<button class="lightbox-close" aria-label="Close">UŽDARYTI ×</button><img alt="">';
+    lightbox.innerHTML = '<button class="lightbox-close" aria-label="Close"><span lang="lt">UŽDARYTI</span><span lang="en">CLOSE</span> ×</button><img alt="">';
     document.body.appendChild(lightbox);
 
     var lightboxImg = lightbox.querySelector('img');
