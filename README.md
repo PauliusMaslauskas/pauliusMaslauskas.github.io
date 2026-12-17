@@ -29,6 +29,8 @@ Pieces are numbered Modelis 01, 02, 03 … with no separate names.
    which lives in `js/care.js`. Extra photos go as more `<img>` tags inside
    `.product-images`; they stack and open in the lightbox.
    (Folders starting with `_` are not published, so the template never goes live.)
+   Every visible text comes as an LT/EN pair: `<span lang="lt">…</span><span lang="en">…</span>`
+   (`js/lang.js` + CSS show one). Also set the English page title in `data-title-en` on `<html>`.
 3. Add a card for it to the Kolekcija gallery in `home.html`:
    ```html
    <a href="products/NN/" class="lamp-item">

@@ -168,3 +168,29 @@ footer {
     .gallery { grid-template-columns: 1fr; gap: 40px; }
     .lamp-img { height: 280px; }
 }
+
+/* ── Language switch (js/lang.js): text comes as lang="lt" / lang="en" pairs ── */
+html:not([data-lang="en"]) [lang="en"]:not(html),
+html[data-lang="en"] [lang="lt"]:not(html) { display: none !important; }
+.controls {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    display: flex;
+    z-index: 100;
+}
+.controls .theme-toggle { position: static; }
+.lang-toggle {
+    background: transparent;
+    border: none;
+    color: var(--mute);
+    font-family: monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    padding: 6px 8px;
+}
+.lang-toggle:hover { color: var(--ink); }
+@media (max-width: 768px) {
+    .controls { top: 12px; right: 12px; }
+}
