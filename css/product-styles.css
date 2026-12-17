@@ -224,3 +224,18 @@ footer {
 }
 
 a[href^="tel:"] { white-space: nowrap; }
+
+/* ── Buy button → Instagram DM ─────────────────────── */
+.buy-btn {
+    display: block;
+    margin: 24px 0 0;
+    padding: 14px 18px;
+    border: 1px solid var(--ink);
+    color: var(--ink);
+    text-align: center;
+    text-decoration: none;
+    letter-spacing: 3px;
+    font-size: 0.95em;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+.buy-btn:hover { background: var(--ink); color: var(--bg); }
