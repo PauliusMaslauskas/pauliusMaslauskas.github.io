@@ -40,6 +40,8 @@
             'background:var(--bg);color:var(--ink);border:1px solid var(--ink);padding:16px;font-family:monospace;' +
             'font-size:12px;line-height:1.6}' +
             '.consent p{margin:0 0 12px}' +
+            '.consent .row{display:flex;align-items:flex-end}' +
+            '.consent a{color:inherit;margin-left:auto;line-height:1}' +
             '.consent button{font:inherit;letter-spacing:.15em;background:transparent;color:var(--ink);' +
             'border:1px solid var(--ink);padding:8px 14px;margin-right:8px;cursor:pointer}' +
             '.consent button.yes{background:var(--ink);color:var(--bg)}';
@@ -47,14 +49,23 @@
         var el = document.createElement('div');
         el.className = 'consent';
         el.innerHTML =
-            '<p><span lang="lt">Naudojame Meta slapukus, kad galėtume parodyti savo darbus tiems, kurie jau juos matė.</span>' +
-            '<span lang="en">We use Meta cookies to show our work again to people who have already seen it.</span></p>' +
+            '<p><span lang="lt">Ši svetainė naudoja slapukus statistikos ir rinkodaros tikslais.</span>' +
+            '<span lang="en">This site uses cookies for statistics and marketing.</span></p>' +
+            '<div class="row">' +
             '<button class="yes"><span lang="lt">SUTINKU</span><span lang="en">ACCEPT</span></button>' +
-            '<button class="no"><span lang="lt">NE, AČIŪ</span><span lang="en">NO, THANKS</span></button>';
+            '<button class="no"><span lang="lt">NE, AČIŪ</span><span lang="en">NO, THANKS</span></button>' +
+            '<a href="/privatumas/"><span lang="lt">Daugiau</span><span lang="en">More</span></a>' +
+            '</div>';
         el.querySelector('.yes').onclick = function () { set('glosto-consent', 'yes'); el.remove(); start(); };
         el.querySelector('.no').onclick = function () { set('glosto-consent', 'no'); el.remove(); };
         document.body.appendChild(el);
     }
+
+    // "Pakeisti pasirinkimą" link on /privatumas/ calls this to show the banner again.
+    window.glostoConsentReset = function () {
+        try { localStorage.removeItem('glosto-consent'); } catch (e) {}
+        if (!document.querySelector('.consent')) banner();
+    };
 
     var choice = get('glosto-consent');
     if (choice === 'yes') {
